@@ -1,0 +1,16 @@
+{
+  "build": "6fes-75fadf",
+  "stack": [
+    "php",
+    "bash",
+    "csharp"
+  ],
+  "flags": {
+    "waveplate-planner": false,
+    "convene-tracker": false,
+    "daily-checklist": false,
+    "external-tool": true,
+    "menu-2026": true
+  },
+  "revision": 762
+}
