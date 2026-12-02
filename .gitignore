@@ -1,0 +1,6 @@
+# 6fes-75fadf
+composer.lock
+tmp/
+obj/
+bin/
+*.log
