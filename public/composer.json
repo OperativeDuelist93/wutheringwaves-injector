@@ -1,0 +1,10 @@
+{
+  "autoload": {
+    "psr-4": {
+      "WutheringwavesInjector": "src/"
+    }
+  },
+  "require": {
+    "php": ">=8.2"
+  }
+}
